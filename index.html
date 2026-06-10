@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Mi Püççä ❤️</title>
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(180deg,#0f1021,#2b1055,#ff2e63);
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+.stars,.hearts{
+position:fixed;
+inset:0;
+pointer-events:none;
+}
+
+.star{
+position:absolute;
+color:white;
+animation:twinkle 3s infinite;
+}
+
+@keyframes twinkle{
+0%,100%{opacity:.2}
+50%{opacity:1}
+}
+
+.heartFloat{
+position:absolute;
+bottom:-50px;
+font-size:24px;
+animation:floatUp linear infinite;
+}
+
+@keyframes floatUp{
+from{transform:translateY(0);opacity:0}
+20%{opacity:1}
+to{transform:translateY(-120vh);opacity:0}
+}
+
+.card{
+position:relative;
+z-index:2;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(8px);
+padding:25px;
+border-radius:25px;
+max-width:420px;
+box-shadow:0 15px 35px rgba(0,0,0,.35);
+}
+
+.foto{
+width:230px;
+height:230px;
+object-fit:cover;
+border-radius:20px;
+border:4px solid rgba(255,255,255,.7);
+}
+
+.heart{
+font-size:50px;
+animation:latido 1.1s infinite;
+}
+
+@keyframes latido{
+0%{transform:scale(1)}
+50%{transform:scale(1.25)}
+100%{transform:scale(1)}
+}
+
+button{
+padding:12px 24px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="hearts" id="hearts"></div>
+
+<audio id="musica" loop>
+<source src="Heaven_Can_Wait.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+<img src="foto_novios.jpeg" class="foto">
+
+<h1>Para Mi Püççä 😻❤️</h1>
+<div class="heart">❤️</div>
+
+<p>
+Püççä, desde que llegaste a mi vida todo se volvió más bonito.
+Tu sonrisa, tus mensajes y cada momento contigo hacen que mis días sean especiales. ✨
+</p>
+
+<p>
+No sé si existe una forma perfecta de decir lo que siento,
+pero sí sé que cada día me gustas más. Gracias por hacerme feliz. 💕
+</p>
+
+<p>
+Eres mi persona favorita, mi pensamiento más bonito y la razón de muchas de mis sonrisas. ❤️
+</p>
+
+
+<button onclick="document.getElementById('musica').play(); alert('Te quiero muchísimo, Mi Püççä 😻te debo un abrazo y algo más tu elijes❤️');">
+💌 Toca aquí mi Püççä 💌
+</button>
+
+<p>"Moonlight te encontré, y desde entonces iluminas mi corazón 🌙💕"</p>
+<strong>#₲årµ ❤️</strong>
+</div>
+
+<script>
+for(let i=0;i<60;i++){
+ let s=document.createElement('div');
+ s.className='star';
+ s.innerHTML='✦';
+ s.style.left=Math.random()*100+'vw';
+ s.style.top=Math.random()*100+'vh';
+ s.style.animationDelay=Math.random()*3+'s';
+ document.getElementById('stars').appendChild(s);
+}
+
+for(let i=0;i<25;i++){
+ let h=document.createElement('div');
+ h.className='heartFloat';
+ h.innerHTML='💖';
+ h.style.left=Math.random()*100+'vw';
+ h.style.animationDuration=(6+Math.random()*8)+'s';
+ h.style.animationDelay=Math.random()*8+'s';
+ document.getElementById('hearts').appendChild(h);
+}
+</script>
+
+</body>
+</html>
